@@ -147,3 +147,53 @@ jm_nfl_schedule <- function(season){
   }
 
 }
+
+
+abbreviations_fix <- tribble(
+  ~from, ~to,
+  "WSH", "WAS",
+  "JAX", "JAC"
+)
+
+row <- "
+<tr valign='center' align='center' id='{game_id}'>
+	<td>{road} @ {home}</td>
+	<td>{comment}</td>
+	<td>{pick}</td>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>"
+
+weekheader <- '<u><a name="Week{week_no}">Week {week_no}</a></u>\n'
+
+tableheader <- "<html>
+
+<table border='1' id='s2026w{week_no}'>
+<thead><tr>
+	<th>Game</th>
+	<th>Comment</th>
+	<th>JMM</th>
+	<th>Comment</th>
+    	<th>BCH</th>
+	<th>Comment</th>
+    	<th>JRDH</th>
+</tr></thead>\n"
+
+tablefooter <- "<tbody>\n<tr valign='center' align='center' id='s2026w{week_no}picks' style='background: rgb(0, 0, 153); color: rgb(255, 255, 255);'>
+        <td rowspan='2'>Totals:</td>
+        <td colspan='2'>Last week ?-?; season so far: ??-??</td>
+        <td colspan='2'>Last week ?-?; season so far: ??-??</td>
+        <td colspan='2'>Last week ?-?; season so far: ??-??</td>
+</tr>
+<tr valign='center' align='center' id='s2026w{week_no}longs' style='background: rgb(153, 0, 0); color: rgb(255, 255, 255);'>
+        <td colspan='2'>Last week ?-?; season so far: ??-??</td>
+        <td colspan='2'>Last week ?-?; season so far: ??-??</td>
+        <td colspan='2'>Last week ?-?; season so far: ??-??</td>
+</tr>
+</tbody>
+</table></html>
+
+<hr>
+"

@@ -5,7 +5,7 @@ library(espnscrapeR)
 library(gt)
 source("helpers.R")
 
-param_season <- 2025
+param_season <- 2026
 
 divisions <- tribble(
   ~team,~division,~abbreviation,
