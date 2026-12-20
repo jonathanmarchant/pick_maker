@@ -3581,7 +3581,7 @@
   },
   "files": {
     "app.R": {
-      "checksum": "105b57215a6f3eb4b69197f493ace580"
+      "checksum": "d05e4db3bfd5c5a73a1e653509f08d14"
     },
     "autobot.R": {
       "checksum": "e732e7805f3d2e375942b8923570461e"
@@ -3590,7 +3590,7 @@
       "checksum": "aee14d87985eba8a5107c7f5b8d7aa7f"
     },
     "helpers.R": {
-      "checksum": "dfa8496af46b41735cc54364b1638063"
+      "checksum": "0dc8cf0692cbf172ac962b2618deb839"
     },
     "logs_demo/2025-11-07T14-44-13+00-00_simple-addition_1ad38d8ae0145269daeef2.json": {
       "checksum": "ea6f8a389603085de908188c3a195c30"
